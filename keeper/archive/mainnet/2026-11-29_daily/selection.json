@@ -1,0 +1,164 @@
+{
+  "rule": "QUESTION_SELECTION v3.1",
+  "kind": "daily",
+  "commitDeadline": "2026-11-29T23:00:00.000Z",
+  "resolutionDays": 7,
+  "eligible": 12,
+  "chosen": [
+    {
+      "marketId": 4884573,
+      "conditionId": "0x8e2164a06fae80628d8851deeee32645e369713b7607847df6746a6d12f24e37",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "category": "bitcoin-up-or-down-on-november-30-2026",
+      "endsAt": "2026-11-30T17:00:00.000Z",
+      "eventQuestion": "Bitcoin Up or Down on November 30?",
+      "label": "Bitcoin Up or Down on November 30?",
+      "marketQuestion": "Bitcoin Up or Down on November 30?",
+      "tags": [
+        "Crypto",
+        "BTC",
+        "Up/Down",
+        "Daily"
+      ],
+      "title": "Bitcoin Up or Down on November 30?",
+      "dailyCrypto": true,
+      "vol24h": 7.84
+    },
+    {
+      "marketId": 4884574,
+      "conditionId": "0xe6366e34348c74caac84506f679001b0795acfed6a41169a044d0b9fde02e3d1",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "category": "ethereum-up-or-down-on-november-30-2026",
+      "endsAt": "2026-11-30T17:00:00.000Z",
+      "eventQuestion": "Ethereum Up or Down on November 30?",
+      "label": "Ethereum Up or Down on November 30?",
+      "marketQuestion": "Ethereum Up or Down on November 30?",
+      "tags": [
+        "Crypto",
+        "ETH",
+        "Up/Down",
+        "Daily"
+      ],
+      "title": "Ethereum Up or Down on November 30?",
+      "dailyCrypto": true,
+      "vol24h": 0
+    },
+    {
+      "marketId": 4884575,
+      "conditionId": "0x5d14ca5b0ca3ef0598190bca91cf5b4f16aa975d8c5e420bffff82618941e64f",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "category": "bnb-up-or-down-on-november-30-2026",
+      "endsAt": "2026-11-30T17:00:00.000Z",
+      "eventQuestion": "BNB Up or Down on November 30?",
+      "label": "BNB Up or Down on November 30?",
+      "marketQuestion": "BNB Up or Down on November 30?",
+      "tags": [
+        "Crypto",
+        "Up/Down",
+        "Daily",
+        "BNB"
+      ],
+      "title": "BNB Up or Down on November 30?",
+      "dailyCrypto": true,
+      "vol24h": 0
+    },
+    {
+      "marketId": 4282445,
+      "conditionId": "0xc20c062063b2da9c9897c278122e7a91406fd381677cec69665296ef1f2d6263",
+      "ctf": "0xF64b0b318AAf83BD9071110af24D24445719A07F",
+      "category": "best-chinese-ai-company-end-of-november",
+      "endsAt": "2026-12-01T04:59:00.000Z",
+      "eventQuestion": "Best Chinese AI Company end of November?",
+      "label": "Moonshot",
+      "marketQuestion": "Will Moonshot have the best Chinese AI model at the end of November 2026?",
+      "tags": [
+        "Tech",
+        "AI"
+      ],
+      "title": "Moonshot",
+      "dailyCrypto": false,
+      "vol24h": 1397.43
+    },
+    {
+      "marketId": 4100365,
+      "conditionId": "0x605fa00445c8d35fbb161d3bf182f5dea76156c05868c52826a2dbf7c6d92311",
+      "ctf": "0x9400F8Ad57e9e0F352345935d6D3175975eb1d9F",
+      "category": "what-price-will-bitcoin-hit-in-november-2026",
+      "endsAt": "2026-12-01T05:00:00.000Z",
+      "eventQuestion": "What price will Bitcoin hit in November?",
+      "label": "↑ 82,500",
+      "marketQuestion": "Will Bitcoin reach $82,500 in November?",
+      "tags": [
+        "Crypto",
+        "BTC",
+        "Hit Price"
+      ],
+      "title": "↑ 82,500",
+      "dailyCrypto": false,
+      "vol24h": 1120.19
+    },
+    {
+      "marketId": 2383529,
+      "conditionId": "0xb5c551e76c3df907ecf05e9f46124a05b2f4129573c72af090369831823e92a3",
+      "ctf": "0xF64b0b318AAf83BD9071110af24D24445719A07F",
+      "category": "which-company-has-the-best-ai-model-end-of-november",
+      "endsAt": "2026-12-01T04:59:00.000Z",
+      "eventQuestion": "Which company has the best AI model end of November?",
+      "label": "OpenAI",
+      "marketQuestion": "Will OpenAI have the best AI model at the end of November 2026?",
+      "tags": [
+        "Tech",
+        "AI"
+      ],
+      "title": "OpenAI",
+      "dailyCrypto": false,
+      "vol24h": 776.39
+    },
+    {
+      "marketId": 4849557,
+      "conditionId": "0xd5ca4798bea22ff09e7a44d07e4f7719edd49ab67fc12e6f5f79ddec3712226a",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "category": "sse-composite-index-up-or-down-on-november-30-2026",
+      "endsAt": "2026-11-30T07:00:00.000Z",
+      "eventQuestion": "SSE Composite Index (上证指数) Up or Down on November 30, 2026?",
+      "label": "SSE Composite Index (上证指数) Up or Down on November 30, 2026?",
+      "marketQuestion": "SSE Composite Index (上证指数) Up or Down on November 30, 2026?",
+      "tags": [
+        "Finance",
+        "Stocks",
+        "Daily Up/Down"
+      ],
+      "title": "SSE Composite Index (上证指数) Up or Down on November 30, 2026?",
+      "dailyCrypto": false,
+      "vol24h": 457.71
+    },
+    {
+      "marketId": 4100357,
+      "conditionId": "0xbcdfc6f197c0876d8ec2b3775b71f2943b56ba544484d153b2012d80bd475a7f",
+      "ctf": "0x9400F8Ad57e9e0F352345935d6D3175975eb1d9F",
+      "category": "what-price-will-ethereum-hit-in-november-2026",
+      "endsAt": "2026-12-01T05:00:00.000Z",
+      "eventQuestion": "What price will Ethereum hit in November?",
+      "label": "↑ 2,700",
+      "marketQuestion": "Will Ethereum reach $2,700 in November?",
+      "tags": [
+        "Crypto",
+        "ETH",
+        "Hit Price"
+      ],
+      "title": "↑ 2,700",
+      "dailyCrypto": false,
+      "vol24h": 262.37
+    }
+  ],
+  "funnel": {
+    "open": 14883,
+    "binary": 9847,
+    "notSports": 5975,
+    "liquid": 112,
+    "notPolitics": 73,
+    "inWindow": 12,
+    "events": 10,
+    "chosen": 8
+  }
+}
