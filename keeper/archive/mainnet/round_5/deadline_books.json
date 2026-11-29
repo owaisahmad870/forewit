@@ -1,0 +1,38 @@
+[
+  {
+    "marketId": "4858467",
+    "bps": 5050,
+    "source": "mid",
+    "takenAt": 1795906822467
+  },
+  {
+    "marketId": "4858465",
+    "bps": 4400,
+    "source": "mid",
+    "takenAt": 1795906822626
+  },
+  {
+    "marketId": "4858466",
+    "bps": 4000,
+    "source": "mid",
+    "takenAt": 1795906822784
+  },
+  {
+    "marketId": "4849557",
+    "bps": 6250,
+    "source": "mid",
+    "takenAt": 1795906822943
+  },
+  {
+    "marketId": "2383529",
+    "bps": 210,
+    "source": "mid",
+    "takenAt": 1795906823101
+  },
+  {
+    "marketId": "4849981",
+    "bps": 4950,
+    "source": "mid",
+    "takenAt": 1795906823262
+  }
+]
