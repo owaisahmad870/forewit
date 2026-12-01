@@ -2,7 +2,7 @@
   "sample": false,
   "network": 56,
   "ledger": "0xd11e67ff70ACD42E01d79130f280162b00Bb09B6",
-  "publishedAt": "2026-12-01T01:45:09.396Z",
+  "publishedAt": "2026-12-01T07:16:35.923Z",
   "note": "Live data from BSC mainnet.",
   "snapshot": "snapshot.json",
   "rounds": [
@@ -12,6 +12,7 @@
     "rounds/4.json",
     "rounds/5.json",
     "rounds/6.json",
-    "rounds/7.json"
+    "rounds/7.json",
+    "rounds/8.json"
   ]
 }

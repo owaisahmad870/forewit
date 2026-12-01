@@ -1,11 +1,11 @@
 {
   "network": 56,
   "ledger": "0xd11e67ff70ACD42E01d79130f280162b00Bb09B6",
-  "builtAt": "2026-12-01T01:45:09.396Z",
-  "headBlock": "136720177",
+  "builtAt": "2026-12-01T07:16:35.923Z",
+  "headBlock": "136764543",
   "metrics": {
     "distinctCommitters": 1,
-    "rounds": 7,
+    "rounds": 8,
     "perDay": {
       "2026-11-24": {
         "commits": 1,
@@ -521,8 +521,10 @@
         "1": "No",
         "2": "No",
         "3": "No",
+        "4": "No",
         "5": "No",
-        "6": "Yes"
+        "6": "Yes",
+        "7": "No"
       },
       "baseline": "234255492880738500829267338832776620",
       "commitDeadline": "1795993200",
@@ -569,13 +571,54 @@
       "forecasts": {},
       "scored": {},
       "forfeited": {},
-      "outcomes": {},
+      "outcomes": {
+        "3": "No"
+      },
       "baseline": "56318403352991250",
       "commitDeadline": "1796079600",
       "revealDeadline": "1796166000",
       "resolutionWait": "604800",
       "createdBlock": "136539200",
       "baselineAt": 1796079303,
+      "crowd": null,
+      "flags": [],
+      "commitTiming": {},
+      "commitCount": 0,
+      "revealRate": null
+    },
+    {
+      "roundId": "8",
+      "questions": [
+        {
+          "conditionId": "0x386a996ccb64c36796fc567f17066d00fa0943093f9fbe506558f858ae14b10f",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4934903"
+        },
+        {
+          "conditionId": "0xed7251c6bef899d344814bc387b3cd7d89d459cd85af439aa58bb6bc86db2a87",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4934904"
+        },
+        {
+          "conditionId": "0xae5ab35896fa48a636ee46752c3ea0efaa65bbbb9fb6508bf2ddea8930370ce2",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4934905"
+        }
+      ],
+      "committers": [],
+      "revealed": [],
+      "forecasts": {},
+      "scored": {},
+      "forfeited": {},
+      "outcomes": {},
+      "baseline": null,
+      "commitDeadline": "1796166000",
+      "revealDeadline": "1796252400",
+      "resolutionWait": "604800",
+      "createdBlock": "136731475",
       "crowd": null,
       "flags": [],
       "commitTiming": {},
@@ -813,7 +856,7 @@
     }
   },
   "start": {
-    "headBlock": "136720460",
+    "headBlock": "136764642",
     "contract": "0xD22e00037A2b7791Ab9AEf84111563F15Bd1C83A",
     "count": 7,
     "players": [
