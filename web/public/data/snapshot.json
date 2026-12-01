@@ -1,11 +1,11 @@
 {
   "network": 56,
   "ledger": "0xd11e67ff70ACD42E01d79130f280162b00Bb09B6",
-  "builtAt": "2026-11-28T07:33:22.503Z",
-  "headBlock": "136191095",
+  "builtAt": "2026-12-01T01:45:09.396Z",
+  "headBlock": "136720177",
   "metrics": {
     "distinctCommitters": 1,
-    "rounds": 5,
+    "rounds": 7,
     "perDay": {
       "2026-11-24": {
         "commits": 1,
@@ -25,10 +25,10 @@
       }
     },
     "windowMove": {
-      "rounds": 4,
-      "avgPts": 1.0520833333333335,
+      "rounds": 5,
+      "avgPts": 1.0416666666666667,
       "thresholdPts": 0.5,
-      "active": false
+      "active": true
     }
   },
   "rounds": [
@@ -345,9 +345,23 @@
       "forecasts": {
         "0x4db416baf0127adca78e7571038b763868ff282c": "422234369687556600"
       },
-      "scored": {},
+      "scored": {
+        "0x4db416baf0127adca78e7571038b763868ff282c": {
+          "questions": "4",
+          "brier": "136780000",
+          "baseline": "108735000",
+          "skill": "-28045000",
+          "baselineUsed": true,
+          "at": 1796083592
+        }
+      },
       "forfeited": {},
-      "outcomes": {},
+      "outcomes": {
+        "0": "No",
+        "1": "No",
+        "2": "Yes",
+        "3": "Yes"
+      },
       "baseline": "703711493832708450",
       "commitDeadline": "1795820400",
       "revealDeadline": "1795906800",
@@ -425,12 +439,143 @@
       "forecasts": {},
       "scored": {},
       "forfeited": {},
-      "outcomes": {},
-      "baseline": null,
+      "outcomes": {
+        "0": "Yes",
+        "1": "Yes",
+        "2": "Yes",
+        "3": "Yes",
+        "4": "No",
+        "5": "No"
+      },
+      "baseline": "5984186682667906537380909810",
       "commitDeadline": "1795906800",
       "revealDeadline": "1795993200",
       "resolutionWait": "604800",
       "createdBlock": "136157120",
+      "baselineAt": 1795906502,
+      "crowd": null,
+      "flags": [],
+      "commitTiming": {},
+      "commitCount": 0,
+      "revealRate": null
+    },
+    {
+      "roundId": "6",
+      "questions": [
+        {
+          "conditionId": "0x8e2164a06fae80628d8851deeee32645e369713b7607847df6746a6d12f24e37",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4884573"
+        },
+        {
+          "conditionId": "0xe6366e34348c74caac84506f679001b0795acfed6a41169a044d0b9fde02e3d1",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4884574"
+        },
+        {
+          "conditionId": "0x5d14ca5b0ca3ef0598190bca91cf5b4f16aa975d8c5e420bffff82618941e64f",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4884575"
+        },
+        {
+          "conditionId": "0xc20c062063b2da9c9897c278122e7a91406fd381677cec69665296ef1f2d6263",
+          "ctf": "0xF64b0b318AAf83BD9071110af24D24445719A07F",
+          "yesSlot": 0,
+          "marketId": "4282445"
+        },
+        {
+          "conditionId": "0x605fa00445c8d35fbb161d3bf182f5dea76156c05868c52826a2dbf7c6d92311",
+          "ctf": "0x9400F8Ad57e9e0F352345935d6D3175975eb1d9F",
+          "yesSlot": 0,
+          "marketId": "4100365"
+        },
+        {
+          "conditionId": "0xb5c551e76c3df907ecf05e9f46124a05b2f4129573c72af090369831823e92a3",
+          "ctf": "0xF64b0b318AAf83BD9071110af24D24445719A07F",
+          "yesSlot": 0,
+          "marketId": "2383529"
+        },
+        {
+          "conditionId": "0xd5ca4798bea22ff09e7a44d07e4f7719edd49ab67fc12e6f5f79ddec3712226a",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4849557"
+        },
+        {
+          "conditionId": "0xbcdfc6f197c0876d8ec2b3775b71f2943b56ba544484d153b2012d80bd475a7f",
+          "ctf": "0x9400F8Ad57e9e0F352345935d6D3175975eb1d9F",
+          "yesSlot": 0,
+          "marketId": "4100357"
+        }
+      ],
+      "committers": [],
+      "revealed": [],
+      "forecasts": {},
+      "scored": {},
+      "forfeited": {},
+      "outcomes": {
+        "0": "No",
+        "1": "No",
+        "2": "No",
+        "3": "No",
+        "5": "No",
+        "6": "Yes"
+      },
+      "baseline": "234255492880738500829267338832776620",
+      "commitDeadline": "1795993200",
+      "revealDeadline": "1796079600",
+      "resolutionWait": "604800",
+      "createdBlock": "136347996",
+      "baselineAt": 1795992902,
+      "crowd": null,
+      "flags": [],
+      "commitTiming": {},
+      "commitCount": 0,
+      "revealRate": null
+    },
+    {
+      "roundId": "7",
+      "questions": [
+        {
+          "conditionId": "0x74f3958b1cd89482412f7b1d8fec71e8f530e92abc38333433f459e9329be1c0",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4912252"
+        },
+        {
+          "conditionId": "0xaf7e8bd912cc503bac2d397a880d4fb0eb243a8854c7d7ac6c1b61914be2563f",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4912253"
+        },
+        {
+          "conditionId": "0x51ac5ef8b2617b7334cddc7ad3e51516256b813dd8a78799d6af48e0afdd464e",
+          "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+          "yesSlot": 0,
+          "marketId": "4912254"
+        },
+        {
+          "conditionId": "0x423e68143a99ffa41a83b9fbed0fe625c129a2fe4df2664286f00361028f1470",
+          "ctf": "0x9400F8Ad57e9e0F352345935d6D3175975eb1d9F",
+          "yesSlot": 0,
+          "marketId": "4100407"
+        }
+      ],
+      "committers": [],
+      "revealed": [],
+      "forecasts": {},
+      "scored": {},
+      "forfeited": {},
+      "outcomes": {},
+      "baseline": "56318403352991250",
+      "commitDeadline": "1796079600",
+      "revealDeadline": "1796166000",
+      "resolutionWait": "604800",
+      "createdBlock": "136539200",
+      "baselineAt": 1796079303,
       "crowd": null,
       "flags": [],
       "commitTiming": {},
@@ -629,7 +774,9 @@
             "shares": 26.49,
             "feeUsdt": 0.2,
             "feeBps": 200,
-            "partial": false
+            "partial": false,
+            "payout": 0,
+            "pnl": -10
           },
           {
             "side": null,
@@ -644,27 +791,29 @@
             "shares": 12.91,
             "feeUsdt": 0.06,
             "feeBps": 200,
-            "partial": false
+            "partial": false,
+            "payout": 0,
+            "pnl": -10
           }
         ]
       }
     },
     "totals": {
       "0x4db416baf0127adca78e7571038b763868ff282c": {
-        "trades": 6,
-        "open": 2,
-        "staked": 60,
-        "pnl": 47.62,
-        "roi": 0.7937,
+        "trades": 8,
+        "open": 0,
+        "staked": 80,
+        "pnl": 27.62,
+        "roi": 0.3453,
         "wins": 4,
-        "roiLow": 0.1945,
-        "roiHigh": 1.0933,
+        "roiLow": -0.6018,
+        "roiHigh": 0.9135,
         "enough": false
       }
     }
   },
   "start": {
-    "headBlock": "136191207",
+    "headBlock": "136720460",
     "contract": "0xD22e00037A2b7791Ab9AEf84111563F15Bd1C83A",
     "count": 7,
     "players": [
@@ -731,6 +880,13 @@
       "epoch": "3",
       "roundId": "3",
       "root": "0x58262fb2e4912c3ca6ceb737658505b3e05fedffe13a475728854c67b1979118",
+      "leafCount": 1,
+      "tx": null
+    },
+    {
+      "epoch": "4",
+      "roundId": "6",
+      "root": "0xedcae0ae92d4463d0e7b1102a278d0a77ec75ececa6ae331c3e3f0381a9b6503",
       "leafCount": 1,
       "tx": null
     }

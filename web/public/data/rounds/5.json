@@ -37,7 +37,8 @@
         "Up/Down",
         "Daily",
         "BNB"
-      ]
+      ],
+      "marketPrice": 0.485
     },
     {
       "index": 1,
@@ -53,7 +54,8 @@
         "BTC",
         "Up/Down",
         "Daily"
-      ]
+      ],
+      "marketPrice": 0.42
     },
     {
       "index": 2,
@@ -69,7 +71,8 @@
         "ETH",
         "Up/Down",
         "Daily"
-      ]
+      ],
+      "marketPrice": 0.42
     },
     {
       "index": 3,
@@ -84,7 +87,8 @@
         "Finance",
         "Stocks",
         "Daily Up/Down"
-      ]
+      ],
+      "marketPrice": 0.625
     },
     {
       "index": 4,
@@ -98,7 +102,8 @@
       "tags": [
         "Tech",
         "AI"
-      ]
+      ],
+      "marketPrice": 0.021
     },
     {
       "index": 5,
@@ -113,7 +118,10 @@
         "Finance",
         "Stocks",
         "Daily Up/Down"
-      ]
+      ],
+      "marketPrice": 0.495
     }
-  ]
+  ],
+  "marketPriceAt": "2026-11-28T22:55:02.037Z",
+  "windowMovePts": 1
 }

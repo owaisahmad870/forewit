@@ -1,0 +1,26 @@
+[
+  {
+    "marketId": "4912252",
+    "bps": 6050,
+    "source": "mid",
+    "takenAt": 1796079622369
+  },
+  {
+    "marketId": "4912253",
+    "bps": 7000,
+    "source": "mid",
+    "takenAt": 1796079622486
+  },
+  {
+    "marketId": "4912254",
+    "bps": 5550,
+    "source": "mid",
+    "takenAt": 1796079622599
+  },
+  {
+    "marketId": "4100407",
+    "bps": 200,
+    "source": "last_trade",
+    "takenAt": 1796079622709
+  }
+]

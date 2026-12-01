@@ -1,0 +1,96 @@
+{
+  "network": 56,
+  "ledger": "0xd11e67ff70ACD42E01d79130f280162b00Bb09B6",
+  "roundId": "7",
+  "kind": "daily",
+  "board": "scored",
+  "featured": true,
+  "topic": null,
+  "horizon": null,
+  "optional": false,
+  "funnel": {
+    "open": 14243,
+    "binary": 9727,
+    "notSports": 6283,
+    "liquid": 125,
+    "notPolitics": 93,
+    "inWindow": 4,
+    "events": 4,
+    "chosen": 4
+  },
+  "rule": "QUESTION_SELECTION v3.1",
+  "commitDeadline": "2026-11-30T23:00:00.000Z",
+  "revealDeadline": "2026-12-01T23:00:00.000Z",
+  "resolutionWaitSeconds": "604800",
+  "questions": [
+    {
+      "index": 0,
+      "marketId": "4912252",
+      "conditionId": "0x74f3958b1cd89482412f7b1d8fec71e8f530e92abc38333433f459e9329be1c0",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "eventQuestion": "Bitcoin Up or Down on December 1?",
+      "label": "Bitcoin Up or Down on December 1?",
+      "marketQuestion": "Bitcoin Up or Down on December 1?",
+      "endsAt": "2026-12-01T17:00:00.000Z",
+      "tags": [
+        "Crypto",
+        "BTC",
+        "Up/Down",
+        "Daily"
+      ],
+      "marketPrice": 0.565
+    },
+    {
+      "index": 1,
+      "marketId": "4912253",
+      "conditionId": "0xaf7e8bd912cc503bac2d397a880d4fb0eb243a8854c7d7ac6c1b61914be2563f",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "eventQuestion": "Ethereum Up or Down on December 1?",
+      "label": "Ethereum Up or Down on December 1?",
+      "marketQuestion": "Ethereum Up or Down on December 1?",
+      "endsAt": "2026-12-01T17:00:00.000Z",
+      "tags": [
+        "Crypto",
+        "ETH",
+        "Up/Down",
+        "Daily"
+      ],
+      "marketPrice": 0.67
+    },
+    {
+      "index": 2,
+      "marketId": "4912254",
+      "conditionId": "0x51ac5ef8b2617b7334cddc7ad3e51516256b813dd8a78799d6af48e0afdd464e",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "eventQuestion": "BNB Up or Down on December 1?",
+      "label": "BNB Up or Down on December 1?",
+      "marketQuestion": "BNB Up or Down on December 1?",
+      "endsAt": "2026-12-01T17:00:00.000Z",
+      "tags": [
+        "Crypto",
+        "Up/Down",
+        "Daily",
+        "BNB"
+      ],
+      "marketPrice": 0.545
+    },
+    {
+      "index": 3,
+      "marketId": "4100407",
+      "conditionId": "0x423e68143a99ffa41a83b9fbed0fe625c129a2fe4df2664286f00361028f1470",
+      "ctf": "0x9400F8Ad57e9e0F352345935d6D3175975eb1d9F",
+      "eventQuestion": "What price will Bitcoin hit in November?",
+      "label": "↓ 55,000",
+      "marketQuestion": "Will Bitcoin dip to $55,000 in November?",
+      "endsAt": "2026-12-01T05:00:00.000Z",
+      "tags": [
+        "Crypto",
+        "BTC",
+        "Hit Price"
+      ],
+      "marketPrice": 0.02
+    }
+  ],
+  "marketPriceAt": "2026-11-30T22:55:01.572Z",
+  "windowMovePts": 2
+}
