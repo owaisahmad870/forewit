@@ -1,8 +1,8 @@
 {
   "network": 56,
   "ledger": "0xd11e67ff70ACD42E01d79130f280162b00Bb09B6",
-  "builtAt": "2026-12-01T18:26:43.386Z",
-  "headBlock": "136853775",
+  "builtAt": "2026-12-01T23:57:59.780Z",
+  "headBlock": "136897968",
   "metrics": {
     "distinctCommitters": 1,
     "rounds": 8,
@@ -566,6 +566,9 @@
       "scored": {},
       "forfeited": {},
       "outcomes": {
+        "0": "Yes",
+        "1": "Yes",
+        "2": "Yes",
         "3": "No"
       },
       "baseline": "56318403352991250",
@@ -608,11 +611,12 @@
       "scored": {},
       "forfeited": {},
       "outcomes": {},
-      "baseline": null,
+      "baseline": "25125738908150",
       "commitDeadline": "1796166000",
       "revealDeadline": "1796252400",
       "resolutionWait": "604800",
       "createdBlock": "136731475",
+      "baselineAt": 1796165701,
       "crowd": null,
       "flags": [],
       "commitTiming": {},

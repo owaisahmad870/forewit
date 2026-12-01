@@ -37,7 +37,8 @@
         "BTC",
         "Up/Down",
         "Daily"
-      ]
+      ],
+      "marketPrice": 0.255
     },
     {
       "index": 1,
@@ -53,7 +54,8 @@
         "ETH",
         "Up/Down",
         "Daily"
-      ]
+      ],
+      "marketPrice": 0.275
     },
     {
       "index": 2,
@@ -69,7 +71,10 @@
         "Up/Down",
         "Daily",
         "BNB"
-      ]
+      ],
+      "marketPrice": 0.585
     }
-  ]
+  ],
+  "marketPriceAt": "2026-12-01T22:55:01.413Z",
+  "windowMovePts": 5.166666666666666
 }
