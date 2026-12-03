@@ -1,0 +1,76 @@
+{
+  "rule": "QUESTION_SELECTION v3.1",
+  "kind": "daily",
+  "commitDeadline": "2026-12-03T23:00:00.000Z",
+  "resolutionDays": 7,
+  "eligible": 3,
+  "chosen": [
+    {
+      "marketId": 4991357,
+      "conditionId": "0x6c0fcb71f421a6af4302d218a1fee28fc02d00640240e8be640c5ede5b378738",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "category": "bitcoin-up-or-down-on-december-4-2026",
+      "endsAt": "2026-12-04T17:00:00.000Z",
+      "eventQuestion": "Bitcoin Up or Down on December 4?",
+      "label": "Bitcoin Up or Down on December 4?",
+      "marketQuestion": "Bitcoin Up or Down on December 4?",
+      "tags": [
+        "Crypto",
+        "BTC",
+        "Up/Down",
+        "Daily"
+      ],
+      "title": "Bitcoin Up or Down on December 4?",
+      "dailyCrypto": true,
+      "vol24h": 2
+    },
+    {
+      "marketId": 4991358,
+      "conditionId": "0x37c0b0760102dcf0ddbd51b122f0ebca6064afcf70f0d24af3558a52098ca54d",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "category": "ethereum-up-or-down-on-december-4-2026",
+      "endsAt": "2026-12-04T17:00:00.000Z",
+      "eventQuestion": "Ethereum Up or Down on December 4?",
+      "label": "Ethereum Up or Down on December 4?",
+      "marketQuestion": "Ethereum Up or Down on December 4?",
+      "tags": [
+        "Crypto",
+        "ETH",
+        "Up/Down",
+        "Daily"
+      ],
+      "title": "Ethereum Up or Down on December 4?",
+      "dailyCrypto": true,
+      "vol24h": 0
+    },
+    {
+      "marketId": 4991361,
+      "conditionId": "0xf69337ffe05f7fbfe23d2e7d1c289fe770d5ae41265333c940cdd970f73a5fac",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "category": "bnb-up-or-down-on-december-4-2026",
+      "endsAt": "2026-12-04T17:00:00.000Z",
+      "eventQuestion": "BNB Up or Down on December 4?",
+      "label": "BNB Up or Down on December 4?",
+      "marketQuestion": "BNB Up or Down on December 4?",
+      "tags": [
+        "Crypto",
+        "Up/Down",
+        "Daily",
+        "BNB"
+      ],
+      "title": "BNB Up or Down on December 4?",
+      "dailyCrypto": true,
+      "vol24h": 0
+    }
+  ],
+  "funnel": {
+    "open": 16076,
+    "binary": 10516,
+    "notSports": 6154,
+    "liquid": 139,
+    "notPolitics": 100,
+    "inWindow": 3,
+    "events": 3,
+    "chosen": 3
+  }
+}

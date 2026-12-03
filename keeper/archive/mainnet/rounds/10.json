@@ -1,0 +1,75 @@
+{
+  "network": 56,
+  "ledger": "0xd11e67ff70ACD42E01d79130f280162b00Bb09B6",
+  "roundId": "10",
+  "kind": "daily",
+  "board": "scored",
+  "featured": true,
+  "topic": null,
+  "horizon": null,
+  "optional": false,
+  "funnel": {
+    "open": 16076,
+    "binary": 10516,
+    "notSports": 6154,
+    "liquid": 139,
+    "notPolitics": 100,
+    "inWindow": 3,
+    "events": 3,
+    "chosen": 3
+  },
+  "rule": "QUESTION_SELECTION v3.1",
+  "commitDeadline": "2026-12-03T23:00:00.000Z",
+  "revealDeadline": "2026-12-04T23:00:00.000Z",
+  "resolutionWaitSeconds": "604800",
+  "questions": [
+    {
+      "index": 0,
+      "marketId": "4991357",
+      "conditionId": "0x6c0fcb71f421a6af4302d218a1fee28fc02d00640240e8be640c5ede5b378738",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "eventQuestion": "Bitcoin Up or Down on December 4?",
+      "label": "Bitcoin Up or Down on December 4?",
+      "marketQuestion": "Bitcoin Up or Down on December 4?",
+      "endsAt": "2026-12-04T17:00:00.000Z",
+      "tags": [
+        "Crypto",
+        "BTC",
+        "Up/Down",
+        "Daily"
+      ]
+    },
+    {
+      "index": 1,
+      "marketId": "4991358",
+      "conditionId": "0x37c0b0760102dcf0ddbd51b122f0ebca6064afcf70f0d24af3558a52098ca54d",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "eventQuestion": "Ethereum Up or Down on December 4?",
+      "label": "Ethereum Up or Down on December 4?",
+      "marketQuestion": "Ethereum Up or Down on December 4?",
+      "endsAt": "2026-12-04T17:00:00.000Z",
+      "tags": [
+        "Crypto",
+        "ETH",
+        "Up/Down",
+        "Daily"
+      ]
+    },
+    {
+      "index": 2,
+      "marketId": "4991361",
+      "conditionId": "0xf69337ffe05f7fbfe23d2e7d1c289fe770d5ae41265333c940cdd970f73a5fac",
+      "ctf": "0x22DA1810B194ca018378464a58f6Ac2B10C9d244",
+      "eventQuestion": "BNB Up or Down on December 4?",
+      "label": "BNB Up or Down on December 4?",
+      "marketQuestion": "BNB Up or Down on December 4?",
+      "endsAt": "2026-12-04T17:00:00.000Z",
+      "tags": [
+        "Crypto",
+        "Up/Down",
+        "Daily",
+        "BNB"
+      ]
+    }
+  ]
+}
