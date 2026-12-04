@@ -1,0 +1,26 @@
+[
+  {
+    "marketId": "5010975",
+    "bps": 2150,
+    "source": "mid",
+    "takenAt": 1796425221118
+  },
+  {
+    "marketId": "5010976",
+    "bps": 1750,
+    "source": "mid",
+    "takenAt": 1796425221327
+  },
+  {
+    "marketId": "5010977",
+    "bps": 1300,
+    "source": "mid",
+    "takenAt": 1796425221518
+  },
+  {
+    "marketId": "4896211",
+    "bps": 500,
+    "source": "mid",
+    "takenAt": 1796425221754
+  }
+]
