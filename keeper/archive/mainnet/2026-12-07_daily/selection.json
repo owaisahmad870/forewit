@@ -7,10 +7,10 @@
   "chosen": [],
   "funnel": {
     "open": 20000,
-    "binary": 14733,
-    "notSports": 9080,
-    "liquid": 166,
-    "notPolitics": 113,
+    "binary": 14659,
+    "notSports": 8971,
+    "liquid": 160,
+    "notPolitics": 108,
     "inWindow": 0,
     "events": 0,
     "chosen": 0
