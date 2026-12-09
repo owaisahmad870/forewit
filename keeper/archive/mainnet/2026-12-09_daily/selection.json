@@ -1,0 +1,18 @@
+{
+  "rule": "QUESTION_SELECTION v3.1",
+  "kind": "daily",
+  "commitDeadline": "2026-12-09T23:00:00.000Z",
+  "resolutionDays": 7,
+  "eligible": 0,
+  "chosen": [],
+  "funnel": {
+    "open": 19559,
+    "binary": 14471,
+    "notSports": 8910,
+    "liquid": 131,
+    "notPolitics": 83,
+    "inWindow": 0,
+    "events": 0,
+    "chosen": 0
+  }
+}
