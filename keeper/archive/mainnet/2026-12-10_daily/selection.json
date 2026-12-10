@@ -6,11 +6,11 @@
   "eligible": 0,
   "chosen": [],
   "funnel": {
-    "open": 17610,
-    "binary": 12155,
-    "notSports": 6968,
-    "liquid": 156,
-    "notPolitics": 94,
+    "open": 17386,
+    "binary": 11938,
+    "notSports": 6838,
+    "liquid": 163,
+    "notPolitics": 89,
     "inWindow": 0,
     "events": 0,
     "chosen": 0
